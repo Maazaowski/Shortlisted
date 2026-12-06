@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "builtAt": "2026-12-06T11:59:10.593Z",
+  "counts": {
+    "listings": 11175,
+    "companies": 281,
+    "fields": 16
+  },
+  "files": [
+    {
+      "family": "remote",
+      "name": "remote.ndjson.gz",
+      "listings": 8062
+    },
+    {
+      "family": "relocate",
+      "name": "relocate.ndjson.gz",
+      "listings": 2936
+    },
+    {
+      "family": "gulf",
+      "name": "gulf.ndjson.gz",
+      "listings": 525
+    }
+  ],
+  "attribution": [
+    {
+      "source": "uk-sponsor-register",
+      "name": "Register of licensed sponsors: workers, Home Office. Contains public sector information licensed under the Open Government Licence v3.0.",
+      "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers"
+    }
+  ]
+}
